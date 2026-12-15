@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Corrected four controls against the Official Journal:
+  - `aia-5.1.ba`: the exception of Article 5(1b) is about not increasing exposure or altering the
+    nature of the activities; it does not depend on earlier consent. `aia-5.1.bb`: the provider and
+    deployer tests are in Article 5(1a), not 5(1b).
+  - `aia-6`: the guidance for Article 6(1b) described 6(1c), and the one for 6(1c) described a rule
+    that is not in the text.
+  - `aia-26`: the labels of the items are now the paragraph numbers of Article 26. Identifiers are unchanged.
+  - `aia-99`: the lower ceiling for small mid-cap enterprises covers Article 99(4) and (5), not 99(3).
 - Erratum: the README said that 50 of the Act's 113 articles are modelled. The catalog has
   50 controls covering 41 distinct articles, because Article 5 has one control per
   prohibition. The catalog itself is unchanged.

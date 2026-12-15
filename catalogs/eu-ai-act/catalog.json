@@ -631,7 +631,7 @@
               {
                 "id": "aia-5.1.ba_gdn",
                 "name": "guidance",
-                "prose": "Inserted into Article 5(1) by Regulation (EU) 2026/1744 as point (ba), applicable from 2 December 2026. Article 5(1a) distinguishes the provider test (intended purpose, or a reasonably foreseeable and reproducible outcome without adequate safeguards) from the deployer test (purposeful use). The prohibition does not cover manipulation of material lawfully generated with the person's consent where the manipulation does not alter its sexual nature or meaning. Assess intended purpose, foreseeable output, safeguards, consent and actual use separately."
+                "prose": "Inserted into Article 5(1) by Regulation (EU) 2026/1744 as point (ba), applicable from 2 December 2026. Article 5(1a) distinguishes the provider test (intended purpose, or a reasonably foreseeable and reproducible outcome without adequate safeguards) from the deployer test (purposeful use). Under Article 5(1b), manipulating material in a way that does not increase the exposure of any depicted intimate parts or alter the nature of any depicted sexually explicit activities does not constitute manipulation for the purposes of point (ba). Assess intended purpose, foreseeable output, safeguards, consent and actual use separately."
               }
             ]
           },
@@ -701,7 +701,7 @@
               {
                 "id": "aia-5.1.bb_gdn",
                 "name": "guidance",
-                "prose": "Inserted into Article 5(1) by Regulation (EU) 2026/1744 as point (bb), applicable from 2 December 2026. The definitions are those of Directive 2011/93/EU. Article 5(1b) distinguishes the provider test (intended purpose, or a reasonably foreseeable and reproducible outcome without adequate safeguards) from the deployer test (purposeful use). The scope of any 'without right' exception is determined by applicable national law."
+                "prose": "Inserted into Article 5(1) by Regulation (EU) 2026/1744 as point (bb), applicable from 2 December 2026. The definitions are those of Directive 2011/93/EU. Article 5(1a) distinguishes the provider test (intended purpose, or a reasonably foreseeable and reproducible outcome without adequate safeguards) from the deployer test (purposeful use). The scope of any 'without right' exception is determined by applicable national law."
               }
             ]
           },
@@ -1184,7 +1184,7 @@
                   {
                     "id": "aia-6_gdn",
                     "name": "guidance",
-                    "prose": "The current application dates are 2 December 2027 for Article 6(2) Annex III systems and 2 August 2028 for Article 6(1) Annex I product systems. Under new Article 6(1a), assistance, efficiency, convenience or quality-control functions that are unrelated to product safety are not treated as safety components, unless failure or malfunction could endanger health or safety. Under Article 6(1b), a third-party assessment performed solely for risks unrelated to health or safety does not satisfy Article 6(1)(b). Article 6(1c) preserves the sectoral definition of a safety component where one exists. Where the Article 6(3) derogation is relied on, retain the documented assessment and register the system under Article 49(2)."
+                    "prose": "The current application dates are 2 December 2027 for Article 6(2) Annex III systems and 2 August 2028 for Article 6(1) Annex I product systems. Under new Article 6(1a), AI systems used solely for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation, convenience or quality control do not qualify as safety components. Under Article 6(1b), AI systems the failure or malfunctioning of which would endanger health and safety do qualify, notwithstanding paragraph 1a. Under Article 6(1c), a product required to undergo a third-party conformity assessment solely due to risks other than risks to health and safety does not fulfil the condition in Article 6(1)(b). Where the Article 6(3) derogation is relied on, retain the documented assessment and register the system under Article 49(2)."
                   }
                 ]
               }
@@ -2994,7 +2994,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(3)"
+                            "value": "(4)"
                           }
                         ],
                         "prose": "where the deployer exercises control over input data, ensure that input data is relevant and sufficiently representative in view of the intended purpose"
@@ -3005,7 +3005,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(4)"
+                            "value": "(5)"
                           }
                         ],
                         "prose": "monitor the operation of the system on the basis of the instructions for use and, where relevant, inform providers in accordance with Article 72"
@@ -3016,7 +3016,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(5)"
+                            "value": "(6)"
                           }
                         ],
                         "prose": "keep the automatically generated logs to the extent they are under the deployer's control, for a period appropriate to the intended purpose and of at least six months unless provided otherwise in applicable law"
@@ -3027,7 +3027,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(6)"
+                            "value": "(7)"
                           }
                         ],
                         "prose": "before putting into service or using a high-risk system at the workplace, inform workers' representatives and the affected workers that they will be subject to its use"
@@ -3038,7 +3038,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(7)"
+                            "value": "(8)"
                           }
                         ],
                         "prose": "where the deployer is a public authority or Union institution, comply with the registration obligations of Article 49"
@@ -3049,7 +3049,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(8)"
+                            "value": "(9)"
                           }
                         ],
                         "prose": "where applicable, use the information provided under Article 13 to comply with the data protection impact assessment obligation under the GDPR or the Law Enforcement Directive"
@@ -3060,7 +3060,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(9)"
+                            "value": "(11)"
                           }
                         ],
                         "prose": "where a decision taken on the basis of the system's output concerns a natural person, inform that person that they are subject to its use"
@@ -3071,7 +3071,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(10)"
+                            "value": "(12)"
                           }
                         ],
                         "prose": "cooperate with the relevant competent authorities on any action taken in relation to the high-risk AI system"
@@ -3082,7 +3082,7 @@
                         "props": [
                           {
                             "name": "label",
-                            "value": "(11)"
+                            "value": "(5)"
                           }
                         ],
                         "prose": "where the deployer identifies a serious incident, immediately inform the provider, then the importer or distributor and the relevant market surveillance authorities (Article 73 applies where the provider cannot be reached)"
@@ -4624,12 +4624,12 @@
               {
                 "id": "aia-99_smt",
                 "name": "statement",
-                "prose": "Non-compliance is subject to administrative fines laid down by the Member States, which shall be effective, proportionate and dissuasive and shall take into account the interests of SMEs including start-ups and their economic viability. Non-compliance with the prohibition of the AI practices referred to in Article 5 is subject to administrative fines of up to {{ insert: param, aia-99_prm_1 }}. Non-compliance with any other provision related to operators or notified bodies, other than Article 5, is subject to administrative fines of up to {{ insert: param, aia-99_prm_2 }}. The supply of incorrect, incomplete or misleading information to notified bodies or national competent authorities in reply to a request is subject to administrative fines of up to {{ insert: param, aia-99_prm_3 }}. Where the offender is an undertaking, the ceiling is the higher of the fixed amount and the applicable percentage of worldwide annual turnover. For SMEs including start-ups, and for small mid-cap companies under Article 99(6a), the applicable ceiling is the lower of the percentage and the fixed amount."
+                "prose": "Non-compliance is subject to administrative fines laid down by the Member States, which shall be effective, proportionate and dissuasive and shall take into account the interests of SMEs including start-ups and their economic viability. Non-compliance with the prohibition of the AI practices referred to in Article 5 is subject to administrative fines of up to {{ insert: param, aia-99_prm_1 }}. Non-compliance with any other provision related to operators or notified bodies, other than Article 5, is subject to administrative fines of up to {{ insert: param, aia-99_prm_2 }}. The supply of incorrect, incomplete or misleading information to notified bodies or national competent authorities in reply to a request is subject to administrative fines of up to {{ insert: param, aia-99_prm_3 }}. Where the offender is an undertaking, the ceiling is the higher of the fixed amount and the applicable percentage of worldwide annual turnover. For SMEs including start-ups, the ceiling of each of these fines is the lower of the percentage and the fixed amount (Article 99(6)). For small mid-cap enterprises the lower ceiling applies only to the fines of Article 99(4) and (5), not to those for prohibited practices under Article 99(3) (Article 99(6a))."
               },
               {
                 "id": "aia-99_gdn",
                 "name": "guidance",
-                "prose": "Included so that assessment findings can be weighted by exposure. Chapter XII applies from 2 August 2025, with the exception of Article 101 (fines for providers of general-purpose AI models), which applies from the general application date. Separate regimes apply to Union institutions (Article 100) and to providers of general-purpose AI models (Article 101); neither is included in this catalog release. Amended by Regulation (EU) 2026/1744 with effect from 27 July 2026: Article 99(1) now also requires Member States to provide non-monetary enforcement measures, and a new Article 99(6a) caps fines for small mid-cap companies at the lower of the applicable percentage and the applicable fixed amount. The Omnibus also added AI Office enforcement powers over general-purpose AI systems and very large online platforms (Articles 75, 75a-75d) applicable from 2 August 2026."
+                "prose": "Included so that assessment findings can be weighted by exposure. Chapter XII applies from 2 August 2025, with the exception of Article 101 (fines for providers of general-purpose AI models), which applies from the general application date. Separate regimes apply to Union institutions (Article 100) and to providers of general-purpose AI models (Article 101); neither is included in this catalog release. Amended by Regulation (EU) 2026/1744 with effect from 27 July 2026: Article 99(1) now also requires Member States to provide non-monetary enforcement measures, and a new Article 99(6a) caps the fines of Article 99(4) and (5) for small mid-cap enterprises at the lower of the applicable percentage and the applicable fixed amount. The Omnibus also added AI Office enforcement powers over general-purpose AI systems and very large online platforms (Articles 75, 75a-75d) applicable from 2 August 2026."
               }
             ]
           }
