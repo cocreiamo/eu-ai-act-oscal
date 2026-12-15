@@ -49,7 +49,7 @@ material).
 | `aia-43` | Bodies notified under other harmonisation legislation apply by 28 January 2028 |
 | `aia-49` | Annex VIII §B registration reduced (points 7 and 9 deleted); Article 6(3) self-assessed systems still register |
 | `aia-50` | **Not deferred.** Marking transition to 2026-12-02 for pre-existing generative systems (Article 111(4)); Article 50(7) Commission power retained |
-| `aia-99` | Non-monetary enforcement measures added to 99(1); new 99(6a) caps SMC fines at the lower of percentage or fixed amount |
+| `aia-99` | Non-monetary enforcement measures added to 99(1); new 99(6a) caps SMC fines under 99(4) and (5) at the lower of percentage or fixed amount |
 
 ## The unresolved question
 

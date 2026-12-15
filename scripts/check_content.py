@@ -46,7 +46,7 @@ if "Article 10(2)-(5)" in prose or "Article 10(5) permits" in prose:
 required_fragments = {
     "aia-2": ["Article 2(13)", "currently applicable delegated act"],
     "aia-4a": ["records of processing explain why", "why other data could not adequately"],
-    "aia-5.1.ba": ["reasonably foreseeable and reproducible", "purposefully use", "does not alter its sexual nature or meaning"],
+    "aia-5.1.ba": ["reasonably foreseeable and reproducible", "purposefully use", "does not increase the exposure"],
     "aia-5.1.bb": ["reasonably foreseeable and reproducible", "purposefully use"],
     "aia-6": ["2 December 2027", "2 August 2028", "Article 6(1a)", "Article 6(1b)", "Article 6(1c)"],
     "aia-10": ["Article 10(2)-(4)", "deleted Article 10(5)"],
